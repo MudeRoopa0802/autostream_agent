@@ -1,0 +1,15 @@
+# AutoStream AI Agent — Dependencies
+# Install: pip install -r requirements.txt
+ 
+# LangChain + LangGraph
+langchain>=0.2.0
+langchain-core>=0.2.0
+langgraph>=0.1.0
+ 
+# OpenRouter uses OpenAI-compatible API
+langchain-openai>=0.1.0
+openai>=1.30.0
+ 
+# Utilities
+python-dotenv>=1.0.0
+ 

@@ -1,0 +1,70 @@
+{
+  "company": {
+    "name": "AutoStream",
+    "description": "AutoStream is a SaaS platform providing automated video editing tools for content creators. It uses AI to make professional-quality video editing fast, affordable, and accessible to everyone.",
+    "tagline": "Edit smarter. Create faster."
+  },
+  "plans": {
+    "basic": {
+      "name": "Basic Plan",
+      "price_monthly": 29,
+      "videos_per_month": 10,
+      "resolution": "720p",
+      "features": [
+        "10 videos per month",
+        "720p resolution",
+        "Auto-cut & trim",
+        "Basic transitions",
+        "Standard templates",
+        "Email support (Mon-Fri)"
+      ],
+      "limitations": [
+        "No AI captions",
+        "No 4K export",
+        "No priority support"
+      ]
+    },
+    "pro": {
+      "name": "Pro Plan",
+      "price_monthly": 79,
+      "videos_per_month": "unlimited",
+      "resolution": "4K",
+      "features": [
+        "Unlimited videos per month",
+        "4K resolution",
+        "AI captions (auto-generated)",
+        "Advanced transitions & effects",
+        "Premium templates",
+        "Brand kit & custom watermarks",
+        "Collaboration tools",
+        "Analytics dashboard",
+        "24/7 priority support"
+      ],
+      "limitations": []
+    }
+  },
+  "policies": {
+    "refund_policy": "No refunds are provided after 7 days from the date of purchase. Within the first 7 days, customers may request a full refund by contacting support.",
+    "support_policy": "24/7 live support is available exclusively for Pro plan subscribers. Basic plan users receive email support on business days (Monday to Friday).",
+    "cancellation": "You can cancel your subscription at any time. Your plan remains active until the end of the billing period.",
+    "trial": "AutoStream does not currently offer a free trial, but new users can start with the Basic plan and upgrade at any time."
+  },
+  "faqs": [
+    {
+      "question": "Can I upgrade from Basic to Pro?",
+      "answer": "Yes! You can upgrade from Basic to Pro at any time. You'll be charged the prorated difference for the remaining billing cycle."
+    },
+    {
+      "question": "What platforms is AutoStream available on?",
+      "answer": "AutoStream is a web-based platform accessible from any modern browser. Mobile apps for iOS and Android are coming soon."
+    },
+    {
+      "question": "What video formats does AutoStream support?",
+      "answer": "AutoStream supports MP4, MOV, AVI, MKV, and WebM for both input and output."
+    },
+    {
+      "question": "Is AutoStream good for YouTube creators?",
+      "answer": "Absolutely! AutoStream is optimized for YouTube, Instagram Reels, TikTok, and other platforms. The Pro plan includes platform-specific export presets and AI captions for better accessibility and SEO."
+    }
+  ]
+}
